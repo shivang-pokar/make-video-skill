@@ -1,0 +1,11 @@
+.env
+node_modules/
+out/
+.DS_Store
+__pycache__/
+# made by the build: voice, timelines, finished videos
+yt/*/script.json
+yt/*/chapters/
+public/yt/*/
+Videos/**/*.mp4
+Videos/**/*.mov

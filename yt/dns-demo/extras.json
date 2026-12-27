@@ -1,0 +1,46 @@
+{
+ "title": "DNS kya hai",
+ "lines": {
+  "0": {
+   "board": {
+    "type": "title",
+    "kicker": "Networking",
+    "title": "DNS kya hai?",
+    "subtitle": "naam se number tak"
+   }
+  },
+  "1": {
+   "board": {
+    "type": "compare",
+    "title": "Computer kya samajhta hai?",
+    "left": {
+     "label": "Naam",
+     "points": [
+      "google.com"
+     ]
+    },
+    "right": {
+     "label": "Number",
+     "points": [
+      "IP address"
+     ]
+    }
+   }
+  },
+  "3": {
+   "board": {
+    "type": "title",
+    "kicker": "Yaad rakho",
+    "title": "DNS = phonebook",
+    "subtitle": "naam do, number lo"
+   }
+  },
+  "4": {
+   "board": {
+    "type": "code",
+    "title": "Khud dekho",
+    "code": "import socket\n\nip = socket.gethostbyname(\"google.com\")\nprint(ip)"
+   }
+  }
+ }
+}

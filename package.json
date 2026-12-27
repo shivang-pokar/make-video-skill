@@ -1,0 +1,26 @@
+{
+  "name": "make-video-skill",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "demo:3d": "python3 scripts/yt-build.py dns-demo && node film3d/kit/make.mjs dns-demo",
+    "demo:regular": "python3 scripts/yt-build.py dns-demo && COMP=YtExplainer sh scripts/yt-render.sh dns-demo"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.538",
+    "@remotion/google-fonts": "4.0.538",
+    "lucide-react": "^1.61.0",
+    "mediabunny": "1.62.0",
+    "playwright-core": "1.64.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "4.0.538",
+    "simple-icons": "^16.35.0",
+    "three": "0.170.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.31",
+    "typescript": "^7.0.2"
+  }
+}

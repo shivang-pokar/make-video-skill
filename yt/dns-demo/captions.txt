@@ -1,0 +1,8 @@
+@ Hook
+Browser mein google.com likhte ho, aur page khul jaata hai.
+Par computer ko naam samajh nahi aata, use number chahiye.
+Toh ye number dhoondhta kaun hai?
+@ Phonebook
+DNS internet ki phonebook hai.
+Aap naam dete ho, woh IP address deta hai.
+Naam aapke liye, number machine ke liye.
